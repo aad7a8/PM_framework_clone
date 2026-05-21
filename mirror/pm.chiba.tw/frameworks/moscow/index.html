@@ -1,0 +1,141 @@
+<!DOCTYPE html><html lang="zh-TW"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="google-site-verification" content="l4ErwkRsHctpgxW08FRscRGljkueGz6SO2x1nNDYtkw"><meta name="description" content="把需求分為 Must/Should/Could/Won't 四級，30 分鐘內讓團隊對優先級達成共識。"><!-- GA4 --><script async src="https://www.googletagmanager.com/gtag/js?id=G-H2G2EH31B0"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-H2G2EH31B0');
+    </script><title>MoSCoW 方法（MoSCoW Method）· PMFrame.works</title><!-- Canonical --><link rel="canonical" href="index.html"><!-- Open Graph --><meta property="og:type" content="article"><meta property="og:title" content="MoSCoW 方法（MoSCoW Method）· PMFrame.works"><meta property="og:description" content="把需求分為 Must/Should/Could/Won't 四級，30 分鐘內讓團隊對優先級達成共識。"><meta property="og:url" content="https://pm.chiba.tw/frameworks/moscow/"><meta property="og:image" content="https://pm.chiba.tw/og-default.png"><meta property="og:locale" content="zh_TW"><meta property="og:site_name" content="PMFrame.works 繁中版"><!-- Twitter Card --><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="MoSCoW 方法（MoSCoW Method）· PMFrame.works"><meta name="twitter:description" content="把需求分為 Must/Should/Could/Won't 四級，30 分鐘內讓團隊對優先級達成共識。"><meta name="twitter:image" content="https://pm.chiba.tw/og-default.png"><!-- Fonts with preconnect --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;1,9..144,300;1,9..144,400&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet"><link rel="icon" type="image/svg+xml" href="../../favicon.svg"><!-- Theme init (prevent flash) --><script>
+      (function() {
+        var t = localStorage.getItem('theme');
+        if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', t);
+      })();
+    </script><!-- JSON-LD Structured Data --><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","headline":"MoSCoW 方法 (MoSCoW Method)","alternativeHeadline":"MoSCoW Method","description":"把需求分為 Must/Should/Could/Won't 四級，30 分鐘內讓團隊對優先級達成共識。","author":{"@type":"Person","name":"Dai Clegg"},"publisher":{"@type":"Organization","name":"pm.chiba.tw"},"datePublished":"1994-01-01","articleSection":"執行落地","inLanguage":"zh-TW","url":"https://pm.chiba.tw/frameworks/moscow/"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"MoSCoW 方法（MoSCoW Method）是什麼？","acceptedAnswer":{"@type":"Answer","text":"把需求分為 Must/Should/Could/Won't 四級，30 分鐘內讓團隊對優先級達成共識。"}},{"@type":"Question","name":"MoSCoW 方法 適合什麼時候使用？","acceptedAnswer":{"@type":"Answer","text":"MoSCoW 方法 適用於 需求排序 · 版本規劃 階段，通常需要 30-60 分鐘。由 Dai Clegg 提出。"}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首頁","item":"https://pm.chiba.tw/"},{"@type":"ListItem","position":2,"name":"執行落地","item":"https://pm.chiba.tw/category/execution/"},{"@type":"ListItem","position":3,"name":"MoSCoW 方法"}]}]}</script><link rel="stylesheet" href="../../_astro/_astro_content.jchiuMP7.css">
+<style>.card[data-astro-cid-aluzozqj]{display:block;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:var(--space-lg);transition:all .25s ease;color:var(--text);height:100%}.card[data-astro-cid-aluzozqj]:hover{background:var(--bg-card-hover);border-color:var(--border-light);transform:translateY(-2px)}.card-number[data-astro-cid-aluzozqj]{font-family:var(--font-mono);font-size:.75rem;color:var(--text-dim);margin-bottom:var(--space-sm)}.card-title[data-astro-cid-aluzozqj]{font-family:var(--font-display);font-size:1.2rem;font-weight:600;margin-bottom:var(--space-sm);line-height:1.3}.card[data-astro-cid-aluzozqj] .tag[data-astro-cid-aluzozqj]{margin-bottom:var(--space-sm)}.card-desc[data-astro-cid-aluzozqj]{font-size:.85rem;color:var(--text-muted);line-height:1.6;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+</style>
+<link rel="stylesheet" href="../../_astro/_id_@_@astro.COgccPAw.css"></head> <body>  <header class="site-header" data-astro-cid-3ef6ksr2> <div class="container header-inner" data-astro-cid-3ef6ksr2> <a href="../../index.html" class="back-link" data-astro-cid-3ef6ksr2>&larr; 回到框架列表</a> <a href="../../index.html" class="logo" data-astro-cid-3ef6ksr2> <span class="logo-highlight" data-astro-cid-3ef6ksr2>PM</span>Frame.works
+</a> <span class="header-subtitle" data-astro-cid-3ef6ksr2>執行落地 · #25</span> <nav class="header-nav" data-astro-cid-3ef6ksr2> <a href="../../roadmap/index.html" class="nav-link" data-astro-cid-3ef6ksr2>路線圖</a> <button class="theme-toggle" id="theme-toggle" aria-label="切換明暗模式" data-astro-cid-3ef6ksr2> <span class="theme-icon-light" data-astro-cid-3ef6ksr2>&#9788;</span> <span class="theme-icon-dark" data-astro-cid-3ef6ksr2>&#9790;</span> </button> </nav> </div> </header>  <script type="module">const e=document.getElementById("theme-toggle");e?.addEventListener("click",()=>{const t=document.documentElement.getAttribute("data-theme")==="light"?"dark":"light";document.documentElement.setAttribute("data-theme",t),localStorage.setItem("theme",t)});</script>  <nav class="breadcrumb" aria-label="麵包屑導覽" data-astro-cid-d2b6nkir> <div class="container" data-astro-cid-d2b6nkir> <a href="../../index.html" data-astro-cid-d2b6nkir>首頁</a> <span class="breadcrumb-sep" data-astro-cid-d2b6nkir>/</span> <a href="../../category/execution/index.html" data-astro-cid-d2b6nkir>執行落地</a> <span class="breadcrumb-sep" data-astro-cid-d2b6nkir>/</span> <span data-astro-cid-d2b6nkir>MoSCoW 方法</span> </div> </nav> <article class="framework-detail" data-astro-cid-d2b6nkir> <div class="container" data-astro-cid-d2b6nkir> <section class="detail-hero" data-astro-cid-d2b6nkir> <span class="detail-eyebrow" data-astro-cid-d2b6nkir>Framework Deep Dive</span> <h1 class="detail-title" data-astro-cid-d2b6nkir> MoSCoW 方法 <em data-astro-cid-d2b6nkir>MoSCoW Method</em> </h1> <p class="detail-oneliner" data-astro-cid-d2b6nkir>把需求分為 Must/Should/Could/Won&#39;t 四級，30 分鐘內讓團隊對優先級達成共識。</p>  <!-- Metadata as dl for AIO --> <div class="detail-meta" data-astro-cid-d2b6nkir> <dl class="meta-grid" data-astro-cid-d2b6nkir> <div class="meta-item" data-astro-cid-d2b6nkir> <dt class="meta-label" data-astro-cid-d2b6nkir>提出者</dt> <dd class="meta-value" data-astro-cid-d2b6nkir>Dai Clegg</dd> </div> <div class="meta-item" data-astro-cid-d2b6nkir> <dt class="meta-label" data-astro-cid-d2b6nkir>來源</dt> <dd class="meta-value" data-astro-cid-d2b6nkir>Oracle / DSDM 敏捷框架</dd> </div> <div class="meta-item" data-astro-cid-d2b6nkir> <dt class="meta-label" data-astro-cid-d2b6nkir>適合階段</dt> <dd class="meta-value" data-astro-cid-d2b6nkir>需求排序 · 版本規劃</dd> </div> <div class="meta-item" data-astro-cid-d2b6nkir> <dt class="meta-label" data-astro-cid-d2b6nkir>使用時長</dt> <dd class="meta-value" data-astro-cid-d2b6nkir>30-60 分鐘</dd> </div> </dl> <a href="https://pm.chiba.tw/skills/moscow.md" class="skill-download" download data-astro-cid-d2b6nkir>
+&#x2B07; 下載 Skill
+</a> </div> </section> <section class="detail-content" data-astro-cid-d2b6nkir> <h2 id="什麼時候該用它">什麼時候該用它？</h2>
+<p>當你需要在一群人之間快速達成「哪些需求先做、哪些延後、哪些不做」的共識時。MoSCoW 比 RICE 簡單、比 Impact-Effort 更有結構感。</p>
+<ul>
+<li><strong>版本規劃</strong>：決定下一個 release 要包含哪些功能</li>
+<li><strong>Stakeholder 對齊</strong>：業務、設計、工程對需求優先級各有想法</li>
+<li><strong>MVP 定義</strong>：從一堆想做的功能中篩出「最小可行」的那一組</li>
+<li><strong>專案啟動</strong>：開案時跟客戶確認「哪些是絕對要有的、哪些可以彈性」</li>
+<li><strong>時間壓力下的決策</strong>：Deadline 逼近，必須快速決定砍什麼</li>
+</ul>
+<h2 id="框架結構">框架結構</h2>
+<h3 id="四個等級">四個等級</h3>
+<p><strong>Must have（必須有）</strong></p>
+<p>沒有這些功能，產品不能上線。如果少了任何一個 Must，使用者無法完成核心任務。</p>
+<p>判斷標準：「如果沒有這個，產品能不能用？」答案是「不能」→ Must。</p>
+<p>建議佔比：不超過總需求的 <strong>60%</strong>。如果超過了，你可能把太多東西標成 Must。</p>
+<p><strong>Should have（應該有）</strong></p>
+<p>重要但不致命。沒有的話產品可以運作，但使用者體驗會明顯下降。</p>
+<p>判斷標準：「使用者會不會因為沒有這個而不開心？」答案是「會」→ Should。</p>
+<p><strong>Could have（可以有）</strong></p>
+<p>錦上添花。有了更好，沒有也不會怎樣。</p>
+<p>判斷標準：「使用者會注意到少了這個嗎？」答案是「大概不會」→ Could。</p>
+<p><strong>Won’t have（這次不做）</strong></p>
+<p>明確標記為「這一輪不做」，但不代表永遠不做。這是最重要的等級 — 它讓團隊知道哪些事情已經被考慮過但故意暫時排除。</p>
+<h3 id="跟-kano-模型的關係">跟 Kano 模型的關係</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>MoSCoW</th><th>對應 Kano</th></tr></thead><tbody><tr><td>Must have</td><td>必備屬性</td></tr><tr><td>Should have</td><td>期望屬性</td></tr><tr><td>Could have</td><td>魅力屬性</td></tr><tr><td>Won’t have</td><td>無差異 / 反向</td></tr></tbody></table>
+<h2 id="來源與歷史">來源與歷史</h2>
+<ul>
+<li><strong>1994</strong>：Oracle 顧問 Dai Clegg 在 DSDM（Dynamic Systems Development Method）框架中首次提出</li>
+<li><strong>2000s</strong>：隨著敏捷開發流行，MoSCoW 從瀑布式專案管理進入 Scrum 生態</li>
+<li><strong>2010s</strong>：成為產品管理課程的基礎工具，特別在 Pragmatic Institute 和 Product School 的教材中</li>
+<li><strong>至今</strong>：Jira、Linear、Notion 等工具都支援 MoSCoW 標籤</li>
+</ul>
+<h2 id="真實案例saas-平台-v20-版本規劃">真實案例：SaaS 平台 v2.0 版本規劃</h2>
+<p>一家做中小企業記帳 SaaS 的團隊要規劃 v2.0，收集到 28 個需求。經過 MoSCoW 分類：</p>
+<p><strong>Must have（8 個，29%）：</strong></p>
+<ul>
+<li>多幣別支援（3 個大客戶等著要）</li>
+<li>報表匯出 PDF</li>
+<li>二階段驗證（資安要求）</li>
+</ul>
+<p><strong>Should have（7 個，25%）：</strong></p>
+<ul>
+<li>自動對帳功能</li>
+<li>銀行帳戶串接</li>
+<li>行動版 App</li>
+</ul>
+<p><strong>Could have（6 個，21%）：</strong></p>
+<ul>
+<li>暗色模式</li>
+<li>自訂報表範本</li>
+<li>團隊協作功能</li>
+</ul>
+<p><strong>Won’t have（7 個，25%）：</strong></p>
+<ul>
+<li>AI 自動分類交易（技術風險太高）</li>
+<li>庫存管理模組（超出核心範圍）</li>
+<li>多語系（台灣市場暫時不需要）</li>
+</ul>
+<p><strong>結果</strong>：團隊在 8 週內交付了 Must + 5 個 Should，v2.0 上線後大客戶續約率從 78% 提升到 <strong>92%</strong>。被放在 Won’t 的 AI 分類功能排到 v3.0，等到有更多數據再做。</p>
+<h2 id="使用步驟">使用步驟</h2>
+<h3 id="step-1列出所有需求">Step 1：列出所有需求</h3>
+<p>把所有需求、功能請求、bug 修復列成清單。不要在這步做判斷。</p>
+<h3 id="step-2定義must的標準">Step 2：定義「Must」的標準</h3>
+<p>在分類之前，團隊先對齊：什麼條件構成 Must？建議標準：「如果少了這個，產品能不能上線/客戶會不會解約/法規有沒有問題？」</p>
+<h3 id="step-3先標-must再標-wont">Step 3：先標 Must，再標 Won’t</h3>
+<p>先從兩端開始比較容易。Must 是「沒有不行」，Won’t 是「確定不做」。中間的再分 Should 和 Could。</p>
+<h3 id="step-4檢查-must-比例">Step 4：檢查 Must 比例</h3>
+<p>如果 Must 超過 60%，回頭重新審視。問自己：「這個真的是 Must 嗎？如果延後一個月交付，世界會毀滅嗎？」</p>
+<h3 id="step-5跟-stakeholder-確認">Step 5：跟 Stakeholder 確認</h3>
+<p>把分類結果拿去跟老闆/客戶確認。重點是 Won’t 清單 — 讓他們知道「這些我們知道但故意不做」，而不是「我們忘了」。</p>
+<h2 id="這樣做-vs-避免這些">這樣做 vs 避免這些</h2>
+<h3 id="這樣做">這樣做</h3>
+<ul>
+<li>Won’t 也要寫下來 — 「明確不做」比「忘記了」好得多</li>
+<li>Must 不超過 60% — 如果全部都是 Must，等於沒有排序</li>
+<li>每個等級都要有項目 — 如果 Won’t 是空的，代表你不夠有勇氣</li>
+<li>跟團隊一起分類 — 獨自決定會失去 buy-in</li>
+</ul>
+<h3 id="避免這些">避免這些</h3>
+<ul>
+<li>不要把 Should 和 Must 搞混 — 「老闆很想要」不等於 Must，「沒有使用者無法完成任務」才是</li>
+<li>不要讓 Could 變成「以後再說」的垃圾場 — 定期清理，該刪就刪</li>
+<li>不要在沒有上下文的情況下分類 — 必須先知道 deadline、資源、目標用戶</li>
+<li>不要把 MoSCoW 用在技術架構決策 — 它是需求排序工具，不是架構設計工具</li>
+</ul>
+<div class="maki-take">
+<div class="maki-take-label">Maki 觀點 — 電商場景實戰</div>
+<p>MoSCoW 在電商團隊最好用的場景是「大促活動前的功能凍結」。</p>
+<p>台灣電商每年有幾個大促：38 女王節、618、雙 11、雙 12、年貨大街。每次大促前 1-2 個月，PM 都會面對一堆「老闆說大促前要上的功能」。MoSCoW 可以幫你把這些需求快速分級：</p>
+<ul>
+<li><strong>Must</strong>：金流穩定性、庫存同步正確性、結帳流程不能有 bug — 這些出問題就是營收損失</li>
+<li><strong>Should</strong>：限時搶購倒數計時器、滿額贈活動模組 — 有了更好，但不是活不下去</li>
+<li><strong>Could</strong>：大促主視覺動畫、社群分享集章活動</li>
+<li><strong>Won’t</strong>：新的推薦演算法（大促前不要動核心邏輯）</li>
+</ul>
+<p>另一個實用場景：跟外部廠商（物流、金流）討論整合範圍時，MoSCoW 是最好的溝通語言。說「這個串接是 Must，那個是 Could」比說「這個比較重要」清楚太多。</p>
+<p>最後一個提醒：台灣電商的 Must 清單裡，「LINE 通知」幾乎一定在裡面。出貨通知、到貨通知、退款通知 — 少了任何一個，客服就會被電話灌爆。</p>
+</div> </section> <!-- Similar Frameworks (Comparison) -->  <!-- Related Frameworks --> <section class="related-section" data-astro-cid-d2b6nkir> <h2 class="related-title" data-astro-cid-d2b6nkir>同類框架推薦</h2> <div class="related-grid" data-astro-cid-d2b6nkir> <a href="../rice/index.html" class="card" data-astro-cid-aluzozqj> <div class="card-number" data-astro-cid-aluzozqj># 03</div> <div class="card-body" data-astro-cid-aluzozqj> <h3 class="card-title" data-astro-cid-aluzozqj>RICE 優先級模型</h3> <span class="tag tag-執行落地" data-astro-cid-aluzozqj>執行落地</span> <p class="card-desc" data-astro-cid-aluzozqj>用四個維度算出性價比，終結會議室裡「我覺得這個比較重要」的口水戰。</p> </div> </a><a href="../design-sprint/index.html" class="card" data-astro-cid-aluzozqj> <div class="card-number" data-astro-cid-aluzozqj># 08</div> <div class="card-body" data-astro-cid-aluzozqj> <h3 class="card-title" data-astro-cid-aluzozqj>Google 設計衝刺</h3> <span class="tag tag-執行落地" data-astro-cid-aluzozqj>執行落地</span> <p class="card-desc" data-astro-cid-aluzozqj>五天內用假原型驗證真點子，省下團隊幾個月的開發冤枉路。</p> </div> </a><a href="../okr/index.html" class="card" data-astro-cid-aluzozqj> <div class="card-number" data-astro-cid-aluzozqj># 11</div> <div class="card-body" data-astro-cid-aluzozqj> <h3 class="card-title" data-astro-cid-aluzozqj>OKR 目標與關鍵結果</h3> <span class="tag tag-執行落地" data-astro-cid-aluzozqj>執行落地</span> <p class="card-desc" data-astro-cid-aluzozqj>用野心勃勃的目標搭配可量化的關鍵結果，讓團隊對齊方向、聚焦在真正重要的事情上。</p> </div> </a><a href="../scrum/index.html" class="card" data-astro-cid-aluzozqj> <div class="card-number" data-astro-cid-aluzozqj># 12</div> <div class="card-body" data-astro-cid-aluzozqj> <h3 class="card-title" data-astro-cid-aluzozqj>Scrum 敏捷框架</h3> <span class="tag tag-執行落地" data-astro-cid-aluzozqj>執行落地</span> <p class="card-desc" data-astro-cid-aluzozqj>用固定時間盒的衝刺迭代，讓團隊在不確定中持續交付價值、快速學習調整。</p> </div> </a> </div> </section> </div> </article> <footer class="site-footer" data-astro-cid-sz7xmlte> <div class="container footer-inner" data-astro-cid-sz7xmlte> <a href="../../index.html" class="footer-logo" data-astro-cid-sz7xmlte> <span class="logo-highlight" data-astro-cid-sz7xmlte>PM</span>Frame.works
+</a> <div class="footer-meta" data-astro-cid-sz7xmlte> <span data-astro-cid-sz7xmlte>&copy; 2026 Maki's Digital Atelier. All Rights Reserved.</span> </div> </div> </footer> </body></html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html><html lang="zh-TW"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="google-site-verification" content="l4ErwkRsHctpgxW08FRscRGljkueGz6SO2x1nNDYtkw"><meta name="description" content="用 Impact、Confidence、Ease 三個維度各打 1-10 分再相乘，快速排出功能優先級。簡單到危險。"><!-- GA4 --><script async src="https://www.googletagmanager.com/gtag/js?id=G-H2G2EH31B0"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-H2G2EH31B0');
+    </script><title>ICE 評分模型（ICE Scoring Model）· PMFrame.works</title><!-- Canonical --><link rel="canonical" href="index.html"><!-- Open Graph --><meta property="og:type" content="article"><meta property="og:title" content="ICE 評分模型（ICE Scoring Model）· PMFrame.works"><meta property="og:description" content="用 Impact、Confidence、Ease 三個維度各打 1-10 分再相乘，快速排出功能優先級。簡單到危險。"><meta property="og:url" content="https://pm.chiba.tw/frameworks/ice/"><meta property="og:image" content="https://pm.chiba.tw/og-default.png"><meta property="og:locale" content="zh_TW"><meta property="og:site_name" content="PMFrame.works 繁中版"><!-- Twitter Card --><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="ICE 評分模型（ICE Scoring Model）· PMFrame.works"><meta name="twitter:description" content="用 Impact、Confidence、Ease 三個維度各打 1-10 分再相乘，快速排出功能優先級。簡單到危險。"><meta name="twitter:image" content="https://pm.chiba.tw/og-default.png"><!-- Fonts with preconnect --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;1,9..144,300;1,9..144,400&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet"><link rel="icon" type="image/svg+xml" href="../../favicon.svg"><!-- Theme init (prevent flash) --><script>
+      (function() {
+        var t = localStorage.getItem('theme');
+        if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', t);
+      })();
+    </script><!-- JSON-LD Structured Data --><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","headline":"ICE 評分模型 (ICE Scoring Model)","alternativeHeadline":"ICE Scoring Model","description":"用 Impact、Confidence、Ease 三個維度各打 1-10 分再相乘，快速排出功能優先級。簡單到危險。","author":{"@type":"Person","name":"Sean Ellis"},"publisher":{"@type":"Organization","name":"pm.chiba.tw"},"datePublished":"2010-01-01","articleSection":"執行落地","inLanguage":"zh-TW","url":"https://pm.chiba.tw/frameworks/ice/"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"ICE 評分模型（ICE Scoring Model）是什麼？","acceptedAnswer":{"@type":"Answer","text":"用 Impact、Confidence、Ease 三個維度各打 1-10 分再相乘，快速排出功能優先級。簡單到危險。"}},{"@type":"Question","name":"ICE 評分模型 適合什麼時候使用？","acceptedAnswer":{"@type":"Answer","text":"ICE 評分模型 適用於 功能排序 · 成長實驗 · 資源分配 階段，通常需要 初次評分 30-60 分鐘 · 持續維護每週 15 分鐘。由 Sean Ellis 提出。"}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首頁","item":"https://pm.chiba.tw/"},{"@type":"ListItem","position":2,"name":"執行落地","item":"https://pm.chiba.tw/category/execution/"},{"@type":"ListItem","position":3,"name":"ICE 評分模型"}]}]}</script><link rel="stylesheet" href="../../_astro/_astro_content.jchiuMP7.css">
+<style>.card[data-astro-cid-aluzozqj]{display:block;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:var(--space-lg);transition:all .25s ease;color:var(--text);height:100%}.card[data-astro-cid-aluzozqj]:hover{background:var(--bg-card-hover);border-color:var(--border-light);transform:translateY(-2px)}.card-number[data-astro-cid-aluzozqj]{font-family:var(--font-mono);font-size:.75rem;color:var(--text-dim);margin-bottom:var(--space-sm)}.card-title[data-astro-cid-aluzozqj]{font-family:var(--font-display);font-size:1.2rem;font-weight:600;margin-bottom:var(--space-sm);line-height:1.3}.card[data-astro-cid-aluzozqj] .tag[data-astro-cid-aluzozqj]{margin-bottom:var(--space-sm)}.card-desc[data-astro-cid-aluzozqj]{font-size:.85rem;color:var(--text-muted);line-height:1.6;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+</style>
+<link rel="stylesheet" href="../../_astro/_id_@_@astro.COgccPAw.css"></head> <body>  <header class="site-header" data-astro-cid-3ef6ksr2> <div class="container header-inner" data-astro-cid-3ef6ksr2> <a href="../../index.html" class="back-link" data-astro-cid-3ef6ksr2>&larr; 回到框架列表</a> <a href="../../index.html" class="logo" data-astro-cid-3ef6ksr2> <span class="logo-highlight" data-astro-cid-3ef6ksr2>PM</span>Frame.works
+</a> <span class="header-subtitle" data-astro-cid-3ef6ksr2>執行落地 · #45</span> <nav class="header-nav" data-astro-cid-3ef6ksr2> <a href="../../roadmap/index.html" class="nav-link" data-astro-cid-3ef6ksr2>路線圖</a> <button class="theme-toggle" id="theme-toggle" aria-label="切換明暗模式" data-astro-cid-3ef6ksr2> <span class="theme-icon-light" data-astro-cid-3ef6ksr2>&#9788;</span> <span class="theme-icon-dark" data-astro-cid-3ef6ksr2>&#9790;</span> </button> </nav> </div> </header>  <script type="module">const e=document.getElementById("theme-toggle");e?.addEventListener("click",()=>{const t=document.documentElement.getAttribute("data-theme")==="light"?"dark":"light";document.documentElement.setAttribute("data-theme",t),localStorage.setItem("theme",t)});</script>  <nav class="breadcrumb" aria-label="麵包屑導覽" data-astro-cid-d2b6nkir> <div class="container" data-astro-cid-d2b6nkir> <a href="../../index.html" data-astro-cid-d2b6nkir>首頁</a> <span class="breadcrumb-sep" data-astro-cid-d2b6nkir>/</span> <a href="../../category/execution/index.html" data-astro-cid-d2b6nkir>執行落地</a> <span class="breadcrumb-sep" data-astro-cid-d2b6nkir>/</span> <span data-astro-cid-d2b6nkir>ICE 評分模型</span> </div> </nav> <article class="framework-detail" data-astro-cid-d2b6nkir> <div class="container" data-astro-cid-d2b6nkir> <section class="detail-hero" data-astro-cid-d2b6nkir> <span class="detail-eyebrow" data-astro-cid-d2b6nkir>Framework Deep Dive</span> <h1 class="detail-title" data-astro-cid-d2b6nkir> ICE 評分模型 <em data-astro-cid-d2b6nkir>ICE Scoring Model</em> </h1> <p class="detail-oneliner" data-astro-cid-d2b6nkir>用 Impact、Confidence、Ease 三個維度各打 1-10 分再相乘，快速排出功能優先級。簡單到危險。</p>  <!-- Metadata as dl for AIO --> <div class="detail-meta" data-astro-cid-d2b6nkir> <dl class="meta-grid" data-astro-cid-d2b6nkir> <div class="meta-item" data-astro-cid-d2b6nkir> <dt class="meta-label" data-astro-cid-d2b6nkir>提出者</dt> <dd class="meta-value" data-astro-cid-d2b6nkir>Sean Ellis</dd> </div> <div class="meta-item" data-astro-cid-d2b6nkir> <dt class="meta-label" data-astro-cid-d2b6nkir>來源</dt> <dd class="meta-value" data-astro-cid-d2b6nkir>GrowthHackers</dd> </div> <div class="meta-item" data-astro-cid-d2b6nkir> <dt class="meta-label" data-astro-cid-d2b6nkir>適合階段</dt> <dd class="meta-value" data-astro-cid-d2b6nkir>功能排序 · 成長實驗 · 資源分配</dd> </div> <div class="meta-item" data-astro-cid-d2b6nkir> <dt class="meta-label" data-astro-cid-d2b6nkir>使用時長</dt> <dd class="meta-value" data-astro-cid-d2b6nkir>初次評分 30-60 分鐘 · 持續維護每週 15 分鐘</dd> </div> </dl> <a href="https://pm.chiba.tw/skills/ice.md" class="skill-download" download data-astro-cid-d2b6nkir>
+&#x2B07; 下載 Skill
+</a> </div> </section> <section class="detail-content" data-astro-cid-d2b6nkir> <h2 id="什麼時候該用它">什麼時候該用它？</h2>
+<p>ICE 最適合在「待辦清單上有 30 個功能但只能做 5 個」的時候拿出來。它不是什麼深奧的框架，就是三個維度各打分數然後相乘——但正是這種暴力的簡單性，讓它成為成長團隊最常用的排序工具。</p>
+<ul>
+<li><strong>Sprint Planning</strong>：Backlog 裡堆了一堆 story，需要快速決定這個 sprint 做哪些</li>
+<li><strong>Growth 實驗排序</strong>：成長團隊同時有 20 個 A/B test 想跑，但資源只夠跑 3 個</li>
+<li><strong>功能請求 triage</strong>：客戶回饋和業務需求源源不絕進來，需要一個一致的篩選標準</li>
+<li><strong>季度規劃</strong>：OKR 對齊後，把 Key Results 底下的具體行動排優先級</li>
+<li><strong>新創早期</strong>：資源極度有限，每個決定都是機會成本，ICE 幫你快速做出「夠好」的排序</li>
+<li><strong>跨團隊資源協調</strong>：當多個團隊搶同一組工程資源時，ICE 提供一個相對客觀的比較基準</li>
+</ul>
+<h2 id="框架結構">框架結構</h2>
+<p>ICE 的結構極度簡單：三個維度，各打 1-10 分，相乘得出總分。</p>
+<h3 id="i--impact影響力">I — Impact（影響力）</h3>
+<p>「如果這件事成功了，影響有多大？」</p>
+<ul>
+<li>10 分：直接影響核心指標（營收 +20%、轉換率翻倍）</li>
+<li>7 分：顯著改善關鍵流程（結帳時間減半、客訴量降 30%）</li>
+<li>4 分：改善使用者體驗但難以量化（介面更順、載入更快一點）</li>
+<li>1 分：幾乎不影響任何人（改個內部工具的 icon）</li>
+</ul>
+<h3 id="c--confidence信心度">C — Confidence（信心度）</h3>
+<p>「你有多確定上面的 Impact 評估是對的？」</p>
+<ul>
+<li>10 分：有 A/B test 數據或市場驗證支持</li>
+<li>7 分：有類似案例或使用者研究的間接證據</li>
+<li>4 分：基於團隊經驗的合理推測</li>
+<li>1 分：純粹是猜測或個人偏好</li>
+</ul>
+<h3 id="e--ease容易度">E — Ease（容易度）</h3>
+<p>「做這件事要花多少力氣？」</p>
+<ul>
+<li>10 分：一個人一天內可完成</li>
+<li>7 分：一個人一週內可完成</li>
+<li>4 分：需要跨團隊協作，2-4 週</li>
+<li>1 分：需要大規模重構或外部依賴，一個季度以上</li>
+</ul>
+<h3 id="計算方式">計算方式</h3>
+<p>ICE Score = Impact × Confidence × Ease</p>
+<p>分數範圍：1（最低）到 1,000（最高）。實務上，超過 500 分的項目通常值得立刻做。</p>
+<h2 id="來源與歷史">來源與歷史</h2>
+<ul>
+<li><strong>2010</strong>：Sean Ellis（Dropbox 早期成長負責人、GrowthHackers 創辦人）在成長駭客社群推廣 ICE 作為實驗排序工具</li>
+<li><strong>2013</strong>：GrowthHackers 平台上線，ICE 成為社群的標準排序方法，被數千個成長團隊採用</li>
+<li><strong>2015</strong>：Brian Balfour（HubSpot VP Growth）在其「Growth Machine」系列文章中強化 ICE 的使用方法，提出 Confidence 維度的量化標準</li>
+<li><strong>2017</strong>：Intercom 發表《RICE vs ICE》比較文章，推出 RICE 框架（加入 Reach 維度）作為 ICE 的進化版</li>
+<li><strong>2020s</strong>：ICE 因為夠簡單，在 AI/ML 實驗排序、No-Code 工具團隊中再度流行——需要快速迭代的場景不需要太複雜的評分框架</li>
+</ul>
+<h2 id="真實案例dropbox-的成長實驗引擎">真實案例：Dropbox 的成長實驗引擎</h2>
+<p>Dropbox 在 2010-2012 年的爆發性成長期間，Sean Ellis 帶領的成長團隊同時維護超過 50 個實驗想法。</p>
+<p>ICE 在 Dropbox 的運作方式：</p>
+<ol>
+<li><strong>每週 Brainstorm</strong>：團隊每週產出 10-15 個新的成長實驗想法</li>
+<li><strong>ICE 評分</strong>：每個想法由提出者先打分，然後團隊校準。例如：
+<ul>
+<li>「推薦好友送空間」：Impact 9 × Confidence 7 × Ease 8 = 504 → 優先執行</li>
+<li>「改善上傳速度」：Impact 6 × Confidence 8 × Ease 3 = 144 → 排後面</li>
+<li>「社群媒體分享按鈕」：Impact 4 × Confidence 3 × Ease 9 = 108 → 暫時不做</li>
+</ul>
+</li>
+<li><strong>Top 3 進入執行</strong>：每週只跑 ICE 分數最高的 3 個實驗</li>
+<li><strong>結果回饋</strong>：實驗結果回頭更新 Confidence 分數，讓團隊的預測能力持續校準</li>
+</ol>
+<p>結果：「推薦好友送空間」成為 Dropbox 歷史上最成功的成長策略，用戶從 10 萬成長到 400 萬只花了 15 個月，而這個方案在 ICE 評分中就排名第一。</p>
+<h2 id="使用步驟">使用步驟</h2>
+<h3 id="step-1列出所有候選項目">Step 1：列出所有候選項目</h3>
+<p>把 backlog、實驗清單、功能請求全部攤開。不要先過濾，先確保所有選項都在桌上。建議用 spreadsheet 或 Notion database。</p>
+<h3 id="step-2獨立評分">Step 2：獨立評分</h3>
+<p>讓每個團隊成員獨立對每個項目的 I、C、E 各打 1-10 分。獨立打分是關鍵——先討論再打分會被最大聲的人主導。</p>
+<h3 id="step-3校準會議">Step 3：校準會議</h3>
+<p>把所有人的分數攤開，找出差異最大的項目（例如 A 給 Impact 9 分、B 給 3 分）。針對這些項目討論——差異背後通常是資訊落差或假設不同。</p>
+<h3 id="step-4計算排序">Step 4：計算排序</h3>
+<p>I × C × E 算出總分，由高到低排序。畫一條線——線以上的進入本週期的執行計畫，線以下的留在 backlog。</p>
+<h3 id="step-5執行後校準">Step 5：執行後校準</h3>
+<p>每個項目完成後，比較「預期 Impact」和「實際 Impact」。如果團隊持續高估或低估某個維度，調整評分的校準基準。</p>
+<h2 id="這樣做-vs-避免這些">這樣做 vs 避免這些</h2>
+<h3 id="這樣做">這樣做</h3>
+<ul>
+<li>定義團隊自己的 1-10 分量表——「7 分的 Impact 到底是什麼意思」需要團隊共識</li>
+<li>每季回顧一次 ICE 的預測準確度，校準團隊的評分直覺</li>
+<li>把 Confidence 當成最重要的維度——Impact 高但 Confidence 低的項目，應該先跑小實驗驗證</li>
+<li>搭配 timeboxing 使用——ICE 評分本身不該花超過 1 小時，花太久就失去它「快速」的意義</li>
+</ul>
+<h3 id="避免這些">避免這些</h3>
+<ul>
+<li>不要把 ICE 當成唯一的決策依據——它是排序工具不是決策工具，策略對齊、技術債、合規需求等都不在 ICE 的框架裡</li>
+<li>不要讓一個人獨自打分——個人偏見會讓 ICE 變成「幫自己想做的事找理由」的工具</li>
+<li>不要用小數點——1-10 的整數就夠了，打 7.3 分和 7.5 分的差別是假精確</li>
+<li>不要忽略低分項目的戰略價值——有些基礎建設（如監控、CI/CD）ICE 分數很低但不做會出事</li>
+</ul>
+<div class="maki-take">
+<div class="maki-take-label">Maki 觀點 — 電商場景實戰</div>
+<p>ICE 在電商團隊的最大優勢和最大風險是同一件事：它太簡單了。</p>
+<p>簡單意味著全公司都能用——我見過品牌電商的業務、行銷、客服都能自己對功能請求打 ICE 分數，這在其他更複雜的框架上是不可能的。但簡單也意味著它很容易被操弄——想推什麼功能就把 Impact 打高一點，想阻擋什麼就把 Ease 打低一點。</p>
+<p>在 91APP 的場景裡，我建議 ICE 最適合用在「品牌客戶的功能需求排序」。每個品牌都覺得自己的需求最急，用 ICE 可以把「影響多少品牌」（Impact）、「有沒有類似實作經驗」（Confidence）、「需要動到多少模組」（Ease）結構化，讓排序有個共同語言。</p>
+<p>一個電商特有的坑：Ease 維度容易被嚴重低估。「加一個折價券功能」聽起來 Ease 應該有 7-8 分，但做過電商的人知道，折價券牽涉到金額計算、庫存扣減、退貨退款、報表統計、跨平台同步——實際 Ease 大概只有 3 分。建議讓工程團隊主導 Ease 的評分，其他角色的 Ease 分數僅供參考。</p>
+<p>如果你的 backlog 超過 50 項，建議升級到 RICE（加入 Reach 維度）。ICE 在小量項目時很好用，但項目一多，缺少「影響人數」這個維度會讓排序失準。</p>
+</div> </section> <!-- Similar Frameworks (Comparison) -->  <!-- Related Frameworks --> <section class="related-section" data-astro-cid-d2b6nkir> <h2 class="related-title" data-astro-cid-d2b6nkir>同類框架推薦</h2> <div class="related-grid" data-astro-cid-d2b6nkir> <a href="../rice/index.html" class="card" data-astro-cid-aluzozqj> <div class="card-number" data-astro-cid-aluzozqj># 03</div> <div class="card-body" data-astro-cid-aluzozqj> <h3 class="card-title" data-astro-cid-aluzozqj>RICE 優先級模型</h3> <span class="tag tag-執行落地" data-astro-cid-aluzozqj>執行落地</span> <p class="card-desc" data-astro-cid-aluzozqj>用四個維度算出性價比，終結會議室裡「我覺得這個比較重要」的口水戰。</p> </div> </a><a href="../design-sprint/index.html" class="card" data-astro-cid-aluzozqj> <div class="card-number" data-astro-cid-aluzozqj># 08</div> <div class="card-body" data-astro-cid-aluzozqj> <h3 class="card-title" data-astro-cid-aluzozqj>Google 設計衝刺</h3> <span class="tag tag-執行落地" data-astro-cid-aluzozqj>執行落地</span> <p class="card-desc" data-astro-cid-aluzozqj>五天內用假原型驗證真點子，省下團隊幾個月的開發冤枉路。</p> </div> </a><a href="../okr/index.html" class="card" data-astro-cid-aluzozqj> <div class="card-number" data-astro-cid-aluzozqj># 11</div> <div class="card-body" data-astro-cid-aluzozqj> <h3 class="card-title" data-astro-cid-aluzozqj>OKR 目標與關鍵結果</h3> <span class="tag tag-執行落地" data-astro-cid-aluzozqj>執行落地</span> <p class="card-desc" data-astro-cid-aluzozqj>用野心勃勃的目標搭配可量化的關鍵結果，讓團隊對齊方向、聚焦在真正重要的事情上。</p> </div> </a><a href="../scrum/index.html" class="card" data-astro-cid-aluzozqj> <div class="card-number" data-astro-cid-aluzozqj># 12</div> <div class="card-body" data-astro-cid-aluzozqj> <h3 class="card-title" data-astro-cid-aluzozqj>Scrum 敏捷框架</h3> <span class="tag tag-執行落地" data-astro-cid-aluzozqj>執行落地</span> <p class="card-desc" data-astro-cid-aluzozqj>用固定時間盒的衝刺迭代，讓團隊在不確定中持續交付價值、快速學習調整。</p> </div> </a> </div> </section> </div> </article> <footer class="site-footer" data-astro-cid-sz7xmlte> <div class="container footer-inner" data-astro-cid-sz7xmlte> <a href="../../index.html" class="footer-logo" data-astro-cid-sz7xmlte> <span class="logo-highlight" data-astro-cid-sz7xmlte>PM</span>Frame.works
+</a> <div class="footer-meta" data-astro-cid-sz7xmlte> <span data-astro-cid-sz7xmlte>&copy; 2026 Maki's Digital Atelier. All Rights Reserved.</span> </div> </div> </footer> </body></html>

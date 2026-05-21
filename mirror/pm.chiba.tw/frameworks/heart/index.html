@@ -1,0 +1,253 @@
+<!DOCTYPE html><html lang="zh-TW"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="google-site-verification" content="l4ErwkRsHctpgxW08FRscRGljkueGz6SO2x1nNDYtkw"><meta name="description" content="把「使用者體驗好不好」從玄學變成可追蹤的數字 — Google 內部用了十幾年的 UX 量化框架。"><!-- GA4 --><script async src="https://www.googletagmanager.com/gtag/js?id=G-H2G2EH31B0"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-H2G2EH31B0');
+    </script><title>HEART 體驗指標（HEART Framework）· PMFrame.works</title><!-- Canonical --><link rel="canonical" href="index.html"><!-- Open Graph --><meta property="og:type" content="article"><meta property="og:title" content="HEART 體驗指標（HEART Framework）· PMFrame.works"><meta property="og:description" content="把「使用者體驗好不好」從玄學變成可追蹤的數字 — Google 內部用了十幾年的 UX 量化框架。"><meta property="og:url" content="https://pm.chiba.tw/frameworks/heart/"><meta property="og:image" content="https://pm.chiba.tw/og-default.png"><meta property="og:locale" content="zh_TW"><meta property="og:site_name" content="PMFrame.works 繁中版"><!-- Twitter Card --><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="HEART 體驗指標（HEART Framework）· PMFrame.works"><meta name="twitter:description" content="把「使用者體驗好不好」從玄學變成可追蹤的數字 — Google 內部用了十幾年的 UX 量化框架。"><meta name="twitter:image" content="https://pm.chiba.tw/og-default.png"><!-- Fonts with preconnect --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;1,9..144,300;1,9..144,400&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet"><link rel="icon" type="image/svg+xml" href="../../favicon.svg"><!-- Theme init (prevent flash) --><script>
+      (function() {
+        var t = localStorage.getItem('theme');
+        if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', t);
+      })();
+    </script><!-- JSON-LD Structured Data --><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","headline":"HEART 體驗指標 (HEART Framework)","alternativeHeadline":"HEART Framework","description":"把「使用者體驗好不好」從玄學變成可追蹤的數字 — Google 內部用了十幾年的 UX 量化框架。","author":{"@type":"Person","name":"Kerry Rodden（Google）"},"publisher":{"@type":"Organization","name":"pm.chiba.tw"},"datePublished":"2010-01-01","articleSection":"驗證測試","inLanguage":"zh-TW","url":"https://pm.chiba.tw/frameworks/heart/"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"HEART 體驗指標（HEART Framework）是什麼？","acceptedAnswer":{"@type":"Answer","text":"把「使用者體驗好不好」從玄學變成可追蹤的數字 — Google 內部用了十幾年的 UX 量化框架。"}},{"@type":"Question","name":"HEART 體驗指標 適合什麼時候使用？","acceptedAnswer":{"@type":"Answer","text":"HEART 體驗指標 適用於 產品度量 · UX 評估 · OKR 制定 階段，通常需要 1-2 天（指標設計）/ 持續追蹤。由 Kerry Rodden（Google） 提出。"}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首頁","item":"https://pm.chiba.tw/"},{"@type":"ListItem","position":2,"name":"驗證測試","item":"https://pm.chiba.tw/category/validation/"},{"@type":"ListItem","position":3,"name":"HEART 體驗指標"}]}]}</script><link rel="stylesheet" href="../../_astro/_astro_content.jchiuMP7.css">
+<style>.card[data-astro-cid-aluzozqj]{display:block;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:var(--space-lg);transition:all .25s ease;color:var(--text);height:100%}.card[data-astro-cid-aluzozqj]:hover{background:var(--bg-card-hover);border-color:var(--border-light);transform:translateY(-2px)}.card-number[data-astro-cid-aluzozqj]{font-family:var(--font-mono);font-size:.75rem;color:var(--text-dim);margin-bottom:var(--space-sm)}.card-title[data-astro-cid-aluzozqj]{font-family:var(--font-display);font-size:1.2rem;font-weight:600;margin-bottom:var(--space-sm);line-height:1.3}.card[data-astro-cid-aluzozqj] .tag[data-astro-cid-aluzozqj]{margin-bottom:var(--space-sm)}.card-desc[data-astro-cid-aluzozqj]{font-size:.85rem;color:var(--text-muted);line-height:1.6;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+</style>
+<link rel="stylesheet" href="../../_astro/_id_@_@astro.COgccPAw.css"></head> <body>  <header class="site-header" data-astro-cid-3ef6ksr2> <div class="container header-inner" data-astro-cid-3ef6ksr2> <a href="../../index.html" class="back-link" data-astro-cid-3ef6ksr2>&larr; 回到框架列表</a> <a href="../../index.html" class="logo" data-astro-cid-3ef6ksr2> <span class="logo-highlight" data-astro-cid-3ef6ksr2>PM</span>Frame.works
+</a> <span class="header-subtitle" data-astro-cid-3ef6ksr2>驗證測試 · #20</span> <nav class="header-nav" data-astro-cid-3ef6ksr2> <a href="../../roadmap/index.html" class="nav-link" data-astro-cid-3ef6ksr2>路線圖</a> <button class="theme-toggle" id="theme-toggle" aria-label="切換明暗模式" data-astro-cid-3ef6ksr2> <span class="theme-icon-light" data-astro-cid-3ef6ksr2>&#9788;</span> <span class="theme-icon-dark" data-astro-cid-3ef6ksr2>&#9790;</span> </button> </nav> </div> </header>  <script type="module">const e=document.getElementById("theme-toggle");e?.addEventListener("click",()=>{const t=document.documentElement.getAttribute("data-theme")==="light"?"dark":"light";document.documentElement.setAttribute("data-theme",t),localStorage.setItem("theme",t)});</script>  <nav class="breadcrumb" aria-label="麵包屑導覽" data-astro-cid-d2b6nkir> <div class="container" data-astro-cid-d2b6nkir> <a href="../../index.html" data-astro-cid-d2b6nkir>首頁</a> <span class="breadcrumb-sep" data-astro-cid-d2b6nkir>/</span> <a href="../../category/validation/index.html" data-astro-cid-d2b6nkir>驗證測試</a> <span class="breadcrumb-sep" data-astro-cid-d2b6nkir>/</span> <span data-astro-cid-d2b6nkir>HEART 體驗指標</span> </div> </nav> <article class="framework-detail" data-astro-cid-d2b6nkir> <div class="container" data-astro-cid-d2b6nkir> <section class="detail-hero" data-astro-cid-d2b6nkir> <span class="detail-eyebrow" data-astro-cid-d2b6nkir>Framework Deep Dive</span> <h1 class="detail-title" data-astro-cid-d2b6nkir> HEART 體驗指標 <em data-astro-cid-d2b6nkir>HEART Framework</em> </h1> <p class="detail-oneliner" data-astro-cid-d2b6nkir>把「使用者體驗好不好」從玄學變成可追蹤的數字 — Google 內部用了十幾年的 UX 量化框架。</p>  <!-- Metadata as dl for AIO --> <div class="detail-meta" data-astro-cid-d2b6nkir> <dl class="meta-grid" data-astro-cid-d2b6nkir> <div class="meta-item" data-astro-cid-d2b6nkir> <dt class="meta-label" data-astro-cid-d2b6nkir>提出者</dt> <dd class="meta-value" data-astro-cid-d2b6nkir>Kerry Rodden（Google）</dd> </div> <div class="meta-item" data-astro-cid-d2b6nkir> <dt class="meta-label" data-astro-cid-d2b6nkir>來源</dt> <dd class="meta-value" data-astro-cid-d2b6nkir>Google Research</dd> </div> <div class="meta-item" data-astro-cid-d2b6nkir> <dt class="meta-label" data-astro-cid-d2b6nkir>適合階段</dt> <dd class="meta-value" data-astro-cid-d2b6nkir>產品度量 · UX 評估 · OKR 制定</dd> </div> <div class="meta-item" data-astro-cid-d2b6nkir> <dt class="meta-label" data-astro-cid-d2b6nkir>使用時長</dt> <dd class="meta-value" data-astro-cid-d2b6nkir>1-2 天（指標設計）/ 持續追蹤</dd> </div> </dl> <a href="https://pm.chiba.tw/skills/heart.md" class="skill-download" download data-astro-cid-d2b6nkir>
+&#x2B07; 下載 Skill
+</a> </div> </section> <section class="detail-content" data-astro-cid-d2b6nkir> <h2 id="什麼時候該用它">什麼時候該用它？</h2>
+<p>當老闆問「使用者體驗到底好不好」而你只能回答「呃⋯⋯NPS 分數還可以」的時候。HEART 的價值是把 UX 拆成五個可量化的維度，讓你知道「好」是哪裡好、「不好」是哪裡不好。</p>
+<ul>
+<li><strong>產品改版後的效果評估</strong>：改版到底讓體驗變好還是變差，需要數字說話</li>
+<li><strong>OKR / KPI 制定</strong>：團隊需要跟 UX 相關的可追蹤指標，但不知道該追什麼</li>
+<li><strong>跨團隊對齊 UX 目標</strong>：設計師說「體驗很好」、工程師說「效能很好」、PM 說「轉換率好」，大家講的「好」不是同一件事</li>
+<li><strong>功能優先級決策</strong>：兩個功能都說會「改善體驗」，HEART 幫你量化到底改善了哪個面向、改善多少</li>
+<li><strong>大規模產品的 UX 監控</strong>：使用者量大到不可能每個人都訪談，需要自動化的 UX 度量系統</li>
+<li><strong>向非 UX 背景的利害關係人溝通</strong>：把「體驗」翻譯成主管看得懂的數字</li>
+</ul>
+<h2 id="框架結構">框架結構</h2>
+<h3 id="五個-ux-維度">五個 UX 維度</h3>
+<p>HEART 是五個維度的縮寫，每個維度抓住使用者體驗的一個面向：</p>
+<ol>
+<li>
+<p><strong>Happiness（滿意度）</strong>：使用者對產品的主觀感受</p>
+<ul>
+<li>態度、滿意度、視覺設計感知、推薦意願</li>
+<li>典型指標：NPS、CSAT、SUS（System Usability Scale）、App 評分</li>
+</ul>
+</li>
+<li>
+<p><strong>Engagement（投入度）</strong>：使用者的投入程度和使用深度</p>
+<ul>
+<li>使用頻率、使用時長、功能使用廣度</li>
+<li>典型指標：DAU/MAU、每次工作階段時長、每用戶每週操作次數</li>
+</ul>
+</li>
+<li>
+<p><strong>Adoption（採用度）</strong>：新使用者或新功能的接受程度</p>
+<ul>
+<li>新用戶開始使用、舊用戶開始用新功能</li>
+<li>典型指標：新註冊數、新功能使用率、升級率</li>
+</ul>
+</li>
+<li>
+<p><strong>Retention（留存度）</strong>：使用者持續回來使用的程度</p>
+<ul>
+<li>回訪率、流失率、續約率</li>
+<li>典型指標：D7/D30 留存率、月流失率、續約率</li>
+</ul>
+</li>
+<li>
+<p><strong>Task Success（任務成功率）</strong>：使用者完成特定任務的效率和成功率</p>
+<ul>
+<li>任務完成率、錯誤率、完成時間</li>
+<li>典型指標：結帳成功率、搜尋結果點擊率、表單完成率</li>
+</ul>
+</li>
+</ol>
+<h3 id="goals-signals-metricsgsm流程">Goals-Signals-Metrics（GSM）流程</h3>
+<p>HEART 不只是五個維度，它搭配 GSM 流程才完整：</p>
+<ol>
+<li><strong>Goals（目標）</strong>：這個維度上，你的目標是什麼？例如「提升新功能的採用率」</li>
+<li><strong>Signals（訊號）</strong>：什麼使用者行為代表目標達成？例如「使用者在上線 7 天內使用了新功能」</li>
+<li><strong>Metrics（指標）</strong>：怎麼量化這個訊號？例如「7 天內新功能使用率 = 使用新功能的用戶 / 同期活躍用戶」</li>
+</ol>
+<h3 id="gsm-對照範例">GSM 對照範例</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>維度</th><th>Goal</th><th>Signal</th><th>Metric</th></tr></thead><tbody><tr><td>Happiness</td><td>使用者對搜尋結果滿意</td><td>點擊搜尋結果而非重新搜尋</td><td>首次搜尋結果點擊率</td></tr><tr><td>Engagement</td><td>使用者深度使用編輯功能</td><td>使用進階編輯工具</td><td>每用戶每週使用進階功能次數</td></tr><tr><td>Adoption</td><td>新使用者順利上手</td><td>完成 onboarding 全流程</td><td>Onboarding 完成率</td></tr><tr><td>Retention</td><td>使用者持續使用產品</td><td>週期性回訪</td><td>週留存率</td></tr><tr><td>Task Success</td><td>使用者能快速完成結帳</td><td>結帳流程完成</td><td>結帳完成率 + 平均結帳時間</td></tr></tbody></table>
+<h3 id="不是每個維度都要追">不是每個維度都要追</h3>
+<p>HEART 的設計不是讓你同時追五個維度。根據產品階段和目標，挑 2-3 個最重要的維度深入追蹤就好。早期產品先看 Adoption 和 Task Success；成熟產品重點看 Retention 和 Happiness。</p>
+<h2 id="來源與歷史">來源與歷史</h2>
+<ul>
+<li><strong>2010</strong>：Google UX 研究員 Kerry Rodden 與團隊在 CHI（Computer-Human Interaction）國際研討會發表 HEART 框架，解決 Google 內部「大規模 UX 量化」的需求</li>
+<li><strong>2011-2013</strong>：Google 內部多個產品團隊（Gmail、Google Docs、YouTube）採用 HEART，驗證其在不同產品類型的適用性</li>
+<li><strong>2015</strong>：隨著 UX 設計進入主流，HEART 成為設計和產品團隊最常引用的 UX 度量框架，超越傳統的 NPS 和 SUS</li>
+<li><strong>2018-2020</strong>：Kerry Rodden 加入 Outlier AI 後持續推廣，HEART 被整合進 Google 的 PULSE（內部 UX 度量平台），並影響了 Microsoft、Spotify 等公司的 UX 度量體系</li>
+<li><strong>2020s</strong>：HEART + GSM 成為 PM 面試的高頻考題，也成為產品團隊制定 OKR 時的標準參考框架</li>
+</ul>
+<h2 id="真實案例電商搜尋功能的體驗改善">真實案例：電商搜尋功能的體驗改善</h2>
+<p>一家年營收約 $5 億的台灣電商平台，站內搜尋使用率 45%，但搜尋後的轉換率只有 2.1%（而瀏覽分類的轉換率是 4.8%）。PM 決定用 HEART 框架系統性改善搜尋體驗。</p>
+<p><strong>HEART 評估結果</strong>：</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>維度</th><th>指標</th><th>現況</th><th>問題</th></tr></thead><tbody><tr><td>Happiness</td><td>搜尋滿意度問卷</td><td>3.1/5</td><td>使用者覺得「搜不到想要的東西」</td></tr><tr><td>Engagement</td><td>平均搜尋次數/session</td><td>3.8 次</td><td>太高 — 代表第一次搜不到，要搜很多次</td></tr><tr><td>Adoption</td><td>搜尋功能使用率</td><td>45%</td><td>還可以，不是主要問題</td></tr><tr><td>Retention</td><td>搜尋使用者的 30 天回訪率</td><td>28%</td><td>遠低於非搜尋使用者的 41%</td></tr><tr><td>Task Success</td><td>搜尋→加入購物車</td><td>8.5%</td><td>搜到東西但不買，可能是結果不相關</td></tr></tbody></table>
+<p><strong>最大問題</strong>：Task Success 和 Happiness — 搜尋結果不夠相關。</p>
+<p><strong>改善行動</strong>：</p>
+<ol>
+<li>搜尋演算法優化：加入同義詞對照（「面膜」=「面膜片」=「mask」）</li>
+<li>搜尋結果頁加上篩選器（價格、品牌、評分）</li>
+<li>零結果頁面改善：從「查無結果」改成「推薦相似商品」</li>
+<li>搜尋建議：打字時顯示熱門搜尋詞和自動補完</li>
+</ol>
+<p><strong>3 個月後的 HEART 數據</strong>：</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>維度</th><th>改善前</th><th>改善後</th><th>變化</th></tr></thead><tbody><tr><td>Happiness</td><td>3.1/5</td><td>4.0/5</td><td>+29%</td></tr><tr><td>Engagement（搜尋次數）</td><td>3.8 次</td><td>2.1 次</td><td>-45%（好事！代表一次就搜到）</td></tr><tr><td>Task Success（搜尋→加購）</td><td>8.5%</td><td>14.2%</td><td>+67%</td></tr><tr><td>Retention（搜尋用戶回訪）</td><td>28%</td><td>39%</td><td>+39%</td></tr></tbody></table>
+<p>搜尋轉換率從 2.1% 提升到 3.9%，站內搜尋帶來的月營收增加 $3,800 萬。</p>
+<h2 id="使用步驟">使用步驟</h2>
+<h3 id="step-1選擇要評估的產品範圍">Step 1：選擇要評估的產品範圍</h3>
+<p>HEART 可以用在整個產品，也可以聚焦在單一功能。建議從一個具體功能開始（例如搜尋、結帳、onboarding），因為全產品的 HEART 太抽象，不容易產生可行動的洞察。</p>
+<h3 id="step-2用-gsm-流程填表">Step 2：用 GSM 流程填表</h3>
+<p>每個維度走一遍 Goals → Signals → Metrics。這一步最重要的是「Signal」— 什麼使用者行為代表這個維度的好壞。不要跳過 Signal 直接定 Metric，那會導致你追蹤的指標跟目標脫節。</p>
+<h3 id="step-3挑出-2-3-個優先維度">Step 3：挑出 2-3 個優先維度</h3>
+<p>不要五個維度同時追。問自己：「如果這個功能只能改善一個 UX 面向，應該是哪個？」那就是你的第一優先維度。通常 Task Success 是最直接能改善的，Happiness 是最終想達到的。</p>
+<h3 id="step-4建立基準線和追蹤機制">Step 4：建立基準線和追蹤機制</h3>
+<p>在做任何改動之前，先記錄每個指標的基準值。沒有基準線，改完你不知道是變好還是變差。用 GA、Mixpanel、Amplitude 等工具設定自動追蹤。</p>
+<h3 id="step-5改版後比對-heart-數據">Step 5：改版後比對 HEART 數據</h3>
+<p>每次改版後，用 HEART 數據評估效果。注意：有些維度可能此消彼長 — 例如強制 onboarding 教學可能提高 Task Success 但降低 Engagement（使用者嫌煩）。看全貌才不會顧此失彼。</p>
+<h2 id="這樣做-vs-避免這些">這樣做 vs 避免這些</h2>
+<h3 id="這樣做">這樣做</h3>
+<ul>
+<li>把 GSM 流程當作 HEART 的靈魂 — 沒有 GSM 的 HEART 只是五個好聽的英文字</li>
+<li>不同產品階段追不同維度 — 早期追 Adoption + Task Success，成熟期追 Retention + Happiness</li>
+<li>用 HEART 來溝通 UX 價值 — 「搜尋滿意度從 3.1 升到 4.0」比「體驗變好了」有說服力</li>
+<li>搭配 A/B test 使用 — HEART 告訴你「量什麼」，A/B test 告訴你「改動有沒有效」</li>
+</ul>
+<h3 id="避免這些">避免這些</h3>
+<ul>
+<li>不要五個維度全追 — 資源分散、焦點模糊，最後什麼都沒改善</li>
+<li>不要把 Engagement 跟「越多越好」畫等號 — 搜尋 3.8 次不是高投入，是搜不到的挫折</li>
+<li>不要只看 Happiness — 主觀滿意度容易被表面因素影響，要搭配行為指標</li>
+<li>不要忘記 Task Success — 這是最容易被忽略但最容易改善的維度</li>
+</ul>
+<div class="maki-take">
+<div class="maki-take-label">Maki 觀點 — 電商場景實戰</div>
+<p>HEART 在台灣電商最實用的場景是「結帳流程優化」。</p>
+<p>結帳流程用 HEART 來看：Happiness 看結帳後的滿意度調查、Engagement 看結帳頁面的互動深度（有沒有用折扣碼、有沒有改配送方式）、Adoption 看新推出的結帳功能使用率（例如超商取貨）、Retention 看結帳成功者的回購率、Task Success 看結帳完成率和平均結帳時間。</p>
+<p>台灣電商結帳的典型痛點：Task Success。我看過太多品牌官網的結帳完成率只有 40-50%（意思是一半的人把東西放進購物車後就放棄了）。最常見的原因不是 UX 設計差，而是「結帳到一半發現運費比想像中高」或「不支援我習慣的付款方式」。這些用 HEART 的 Task Success 維度去追蹤，很快就能找到斷點。</p>
+<p>另一個 HEART 在電商的妙用：評估 LINE OA 的互動品質。很多品牌只看 LINE OA 的「開封率」和「點擊率」，但這只是 Engagement 的一小部分。你應該同時看：推播後的 Happiness（有沒有被封鎖）、Adoption（新推出的集點卡有多少人用）、Task Success（從 LINE 推播到完成購買的轉換率）、Retention（LINE 好友的月活躍率）。把這些指標整合起來，才能知道你的 LINE OA 經營策略到底有沒有效。</p>
+<p>實戰建議：如果你只能追一個 HEART 維度，電商選 Task Success。因為它最直接影響營收、最容易量化、最快能看到改善效果。把結帳完成率從 45% 提升到 65%，等於在不增加流量的情況下營收增加 44%。這個 ROI 是任何行銷活動都比不上的。</p>
+</div> </section> <!-- Similar Frameworks (Comparison) -->  <!-- Related Frameworks --> <section class="related-section" data-astro-cid-d2b6nkir> <h2 class="related-title" data-astro-cid-d2b6nkir>同類框架推薦</h2> <div class="related-grid" data-astro-cid-d2b6nkir> <a href="../north-star/index.html" class="card" data-astro-cid-aluzozqj> <div class="card-number" data-astro-cid-aluzozqj># 07</div> <div class="card-body" data-astro-cid-aluzozqj> <h3 class="card-title" data-astro-cid-aluzozqj>北極星指標</h3> <span class="tag tag-驗證測試" data-astro-cid-aluzozqj>驗證測試</span> <p class="card-desc" data-astro-cid-aluzozqj>找到一個最能代表產品核心價值交付的單一指標，作為全團隊的方向錨點。</p> </div> </a><a href="../lean-canvas/index.html" class="card" data-astro-cid-aluzozqj> <div class="card-number" data-astro-cid-aluzozqj># 09</div> <div class="card-body" data-astro-cid-aluzozqj> <h3 class="card-title" data-astro-cid-aluzozqj>精益畫布</h3> <span class="tag tag-驗證測試" data-astro-cid-aluzozqj>驗證測試</span> <p class="card-desc" data-astro-cid-aluzozqj>一頁紙講清楚你的生意：問題、方案、優勢、指標，適合早期創業快速驗證。</p> </div> </a><a href="../ab-testing/index.html" class="card" data-astro-cid-aluzozqj> <div class="card-number" data-astro-cid-aluzozqj># 38</div> <div class="card-body" data-astro-cid-aluzozqj> <h3 class="card-title" data-astro-cid-aluzozqj>A/B 測試框架</h3> <span class="tag tag-驗證測試" data-astro-cid-aluzozqj>驗證測試</span> <p class="card-desc" data-astro-cid-aluzozqj>用對照實驗驗證產品決策，確保變更有統計顯著性支撐，而非基於直覺。</p> </div> </a><a href="../wizard-of-oz/index.html" class="card" data-astro-cid-aluzozqj> <div class="card-number" data-astro-cid-aluzozqj># 52</div> <div class="card-body" data-astro-cid-aluzozqj> <h3 class="card-title" data-astro-cid-aluzozqj>Wizard of Oz 測試</h3> <span class="tag tag-驗證測試" data-astro-cid-aluzozqj>驗證測試</span> <p class="card-desc" data-astro-cid-aluzozqj>前台裝自動、後台靠人工，用最低成本驗證「使用者到底買不買單」。</p> </div> </a> </div> </section> </div> </article> <footer class="site-footer" data-astro-cid-sz7xmlte> <div class="container footer-inner" data-astro-cid-sz7xmlte> <a href="../../index.html" class="footer-logo" data-astro-cid-sz7xmlte> <span class="logo-highlight" data-astro-cid-sz7xmlte>PM</span>Frame.works
+</a> <div class="footer-meta" data-astro-cid-sz7xmlte> <span data-astro-cid-sz7xmlte>&copy; 2026 Maki's Digital Atelier. All Rights Reserved.</span> </div> </div> </footer> </body></html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html><html lang="zh-TW"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="google-site-verification" content="l4ErwkRsHctpgxW08FRscRGljkueGz6SO2x1nNDYtkw"><meta name="description" content="用對照實驗驗證產品決策，確保變更有統計顯著性支撐，而非基於直覺。"><!-- GA4 --><script async src="https://www.googletagmanager.com/gtag/js?id=G-H2G2EH31B0"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-H2G2EH31B0');
+    </script><title>A/B 測試框架（A/B Testing）· PMFrame.works</title><!-- Canonical --><link rel="canonical" href="index.html"><!-- Open Graph --><meta property="og:type" content="article"><meta property="og:title" content="A/B 測試框架（A/B Testing）· PMFrame.works"><meta property="og:description" content="用對照實驗驗證產品決策，確保變更有統計顯著性支撐，而非基於直覺。"><meta property="og:url" content="https://pm.chiba.tw/frameworks/ab-testing/"><meta property="og:image" content="https://pm.chiba.tw/og-default.png"><meta property="og:locale" content="zh_TW"><meta property="og:site_name" content="PMFrame.works 繁中版"><!-- Twitter Card --><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="A/B 測試框架（A/B Testing）· PMFrame.works"><meta name="twitter:description" content="用對照實驗驗證產品決策，確保變更有統計顯著性支撐，而非基於直覺。"><meta name="twitter:image" content="https://pm.chiba.tw/og-default.png"><!-- Fonts with preconnect --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;1,9..144,300;1,9..144,400&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet"><link rel="icon" type="image/svg+xml" href="../../favicon.svg"><!-- Theme init (prevent flash) --><script>
+      (function() {
+        var t = localStorage.getItem('theme');
+        if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', t);
+      })();
+    </script><!-- JSON-LD Structured Data --><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","headline":"A/B 測試框架 (A/B Testing)","alternativeHeadline":"A/B Testing","description":"用對照實驗驗證產品決策，確保變更有統計顯著性支撐，而非基於直覺。","author":{"@type":"Person","name":"Ronald Fisher（統計學）/ Google（產品應用）"},"publisher":{"@type":"Organization","name":"pm.chiba.tw"},"datePublished":"2000-01-01","articleSection":"驗證測試","inLanguage":"zh-TW","url":"https://pm.chiba.tw/frameworks/ab-testing/"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"A/B 測試框架（A/B Testing）是什麼？","acceptedAnswer":{"@type":"Answer","text":"用對照實驗驗證產品決策，確保變更有統計顯著性支撐，而非基於直覺。"}},{"@type":"Question","name":"A/B 測試框架 適合什麼時候使用？","acceptedAnswer":{"@type":"Answer","text":"A/B 測試框架 適用於 功能優化 · 轉換提升 · 持續迭代 階段，通常需要 1-4 週（含設計+執行+分析）。由 Ronald Fisher（統計學）/ Google（產品應用） 提出。"}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首頁","item":"https://pm.chiba.tw/"},{"@type":"ListItem","position":2,"name":"驗證測試","item":"https://pm.chiba.tw/category/validation/"},{"@type":"ListItem","position":3,"name":"A/B 測試框架"}]}]}</script><link rel="stylesheet" href="../../_astro/_astro_content.jchiuMP7.css">
+<style>.card[data-astro-cid-aluzozqj]{display:block;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:var(--space-lg);transition:all .25s ease;color:var(--text);height:100%}.card[data-astro-cid-aluzozqj]:hover{background:var(--bg-card-hover);border-color:var(--border-light);transform:translateY(-2px)}.card-number[data-astro-cid-aluzozqj]{font-family:var(--font-mono);font-size:.75rem;color:var(--text-dim);margin-bottom:var(--space-sm)}.card-title[data-astro-cid-aluzozqj]{font-family:var(--font-display);font-size:1.2rem;font-weight:600;margin-bottom:var(--space-sm);line-height:1.3}.card[data-astro-cid-aluzozqj] .tag[data-astro-cid-aluzozqj]{margin-bottom:var(--space-sm)}.card-desc[data-astro-cid-aluzozqj]{font-size:.85rem;color:var(--text-muted);line-height:1.6;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+</style>
+<link rel="stylesheet" href="../../_astro/_id_@_@astro.COgccPAw.css"></head> <body>  <header class="site-header" data-astro-cid-3ef6ksr2> <div class="container header-inner" data-astro-cid-3ef6ksr2> <a href="../../index.html" class="back-link" data-astro-cid-3ef6ksr2>&larr; 回到框架列表</a> <a href="../../index.html" class="logo" data-astro-cid-3ef6ksr2> <span class="logo-highlight" data-astro-cid-3ef6ksr2>PM</span>Frame.works
+</a> <span class="header-subtitle" data-astro-cid-3ef6ksr2>驗證測試 · #38</span> <nav class="header-nav" data-astro-cid-3ef6ksr2> <a href="../../roadmap/index.html" class="nav-link" data-astro-cid-3ef6ksr2>路線圖</a> <button class="theme-toggle" id="theme-toggle" aria-label="切換明暗模式" data-astro-cid-3ef6ksr2> <span class="theme-icon-light" data-astro-cid-3ef6ksr2>&#9788;</span> <span class="theme-icon-dark" data-astro-cid-3ef6ksr2>&#9790;</span> </button> </nav> </div> </header>  <script type="module">const e=document.getElementById("theme-toggle");e?.addEventListener("click",()=>{const t=document.documentElement.getAttribute("data-theme")==="light"?"dark":"light";document.documentElement.setAttribute("data-theme",t),localStorage.setItem("theme",t)});</script>  <nav class="breadcrumb" aria-label="麵包屑導覽" data-astro-cid-d2b6nkir> <div class="container" data-astro-cid-d2b6nkir> <a href="../../index.html" data-astro-cid-d2b6nkir>首頁</a> <span class="breadcrumb-sep" data-astro-cid-d2b6nkir>/</span> <a href="../../category/validation/index.html" data-astro-cid-d2b6nkir>驗證測試</a> <span class="breadcrumb-sep" data-astro-cid-d2b6nkir>/</span> <span data-astro-cid-d2b6nkir>A/B 測試框架</span> </div> </nav> <article class="framework-detail" data-astro-cid-d2b6nkir> <div class="container" data-astro-cid-d2b6nkir> <section class="detail-hero" data-astro-cid-d2b6nkir> <span class="detail-eyebrow" data-astro-cid-d2b6nkir>Framework Deep Dive</span> <h1 class="detail-title" data-astro-cid-d2b6nkir> A/B 測試框架 <em data-astro-cid-d2b6nkir>A/B Testing</em> </h1> <p class="detail-oneliner" data-astro-cid-d2b6nkir>用對照實驗驗證產品決策，確保變更有統計顯著性支撐，而非基於直覺。</p>  <!-- Metadata as dl for AIO --> <div class="detail-meta" data-astro-cid-d2b6nkir> <dl class="meta-grid" data-astro-cid-d2b6nkir> <div class="meta-item" data-astro-cid-d2b6nkir> <dt class="meta-label" data-astro-cid-d2b6nkir>提出者</dt> <dd class="meta-value" data-astro-cid-d2b6nkir>Ronald Fisher（統計學）/ Google（產品應用）</dd> </div> <div class="meta-item" data-astro-cid-d2b6nkir> <dt class="meta-label" data-astro-cid-d2b6nkir>來源</dt> <dd class="meta-value" data-astro-cid-d2b6nkir>實驗設計方法論</dd> </div> <div class="meta-item" data-astro-cid-d2b6nkir> <dt class="meta-label" data-astro-cid-d2b6nkir>適合階段</dt> <dd class="meta-value" data-astro-cid-d2b6nkir>功能優化 · 轉換提升 · 持續迭代</dd> </div> <div class="meta-item" data-astro-cid-d2b6nkir> <dt class="meta-label" data-astro-cid-d2b6nkir>使用時長</dt> <dd class="meta-value" data-astro-cid-d2b6nkir>1-4 週（含設計+執行+分析）</dd> </div> </dl> <a href="https://pm.chiba.tw/skills/ab-testing.md" class="skill-download" download data-astro-cid-d2b6nkir>
+&#x2B07; 下載 Skill
+</a> </div> </section> <section class="detail-content" data-astro-cid-d2b6nkir> <h2 id="什麼時候該用它">什麼時候該用它？</h2>
+<p>當團隊對「A 方案好還是 B 方案好」爭論不休的時候，A/B 測試讓數據說話。</p>
+<ul>
+<li><strong>轉換率優化</strong>：結帳流程、Landing Page、CTA 按鈕的設計選擇</li>
+<li><strong>功能驗證</strong>：新功能上線前，先對一小群使用者測試效果</li>
+<li><strong>定價實驗</strong>：不確定 $299 還是 $399 更好時</li>
+<li><strong>文案選擇</strong>：Email 主旨、推播文案、商品標題的效果比較</li>
+<li><strong>演算法調整</strong>：推薦系統、搜尋排序的參數調整</li>
+</ul>
+<h2 id="框架結構">框架結構</h2>
+<h3 id="基本原理">基本原理</h3>
+<p>把使用者隨機分成兩組：</p>
+<ul>
+<li><strong>Control（對照組）</strong>：看到現有版本</li>
+<li><strong>Treatment（實驗組）</strong>：看到新版本</li>
+</ul>
+<p>兩組在相同時間、相同條件下跑，唯一的差異就是你要測試的那個變數。</p>
+<h3 id="關鍵概念">關鍵概念</h3>
+<p><strong>1. 假設（Hypothesis）</strong></p>
+<p>格式：「如果我們 [做什麼改變]，那麼 [目標指標] 會 [怎麼變]，因為 [背後原因]。」</p>
+<p>例：「如果我們把 CTA 從『了解更多』改成『免費試用 14 天』，那麼點擊率會提升 15%，因為具體的價值承諾降低了使用者的決策門檻。」</p>
+<p><strong>2. 樣本量（Sample Size）</strong></p>
+<p>需要多少使用者才能得到可靠結論？太少會得到隨機結果，太多浪費時間。通常需要每組 <strong>1,000-10,000</strong> 人，取決於你期望偵測到的差異大小。</p>
+<p><strong>3. 統計顯著性（Statistical Significance）</strong></p>
+<p>業界標準是 <strong>95% 信心水準</strong>（p &#x3C; 0.05）。意思是：這個結果是隨機造成的機率不到 5%。</p>
+<p><strong>4. 實驗時長</strong></p>
+<p>至少跑滿一個完整的業務週期（通常 1-2 週），避免「星期一效應」等時間偏差。</p>
+<h3 id="ab-測試-vs-多變量測試">A/B 測試 vs 多變量測試</h3>
+<ul>
+<li><strong>A/B 測試</strong>：一次只改一個變數（按鈕顏色、文案、排版），結論明確</li>
+<li><strong>多變量測試（MVT）</strong>：同時測試多個變數的組合，需要更大流量</li>
+</ul>
+<h2 id="來源與歷史">來源與歷史</h2>
+<ul>
+<li><strong>1920s</strong>：Ronald Fisher 在農業實驗中建立了隨機對照實驗的統計學基礎</li>
+<li><strong>2000</strong>：Google 開始大規模在搜尋結果中使用 A/B 測試（傳聞 Google 測試過 41 種藍色）</li>
+<li><strong>2006</strong>：Optimizely 等工具平台出現，讓非技術人員也能跑 A/B 測試</li>
+<li><strong>2011</strong>：Barack Obama 的競選團隊用 A/B 測試優化募款頁面，單次測試多募了 <strong>6,000 萬美金</strong></li>
+<li><strong>至今</strong>：Netflix、Amazon、Booking.com 等公司同時運行數千個 A/B 測試</li>
+</ul>
+<h2 id="真實案例obama-競選募款頁的-ab-測試">真實案例：Obama 競選募款頁的 A/B 測試</h2>
+<p>2008 年 Obama 競選團隊測試了募款頁面的多個版本：</p>
+<p><strong>測試變數</strong>：</p>
+<ul>
+<li>4 種不同的 CTA 按鈕文案（Sign Up / Learn More / Join Us Now / Sign Up Now）</li>
+<li>6 種不同的首頁圖片/影片</li>
+</ul>
+<p><strong>結果</strong>：</p>
+<ul>
+<li>最佳 CTA：「Learn More」（而非「Sign Up」），轉換率高出 <strong>18.6%</strong></li>
+<li>最佳視覺：家庭合照（而非演講影片）</li>
+<li>組合效果：最佳版本比原始版本的轉換率高出 <strong>40.6%</strong></li>
+</ul>
+<p><strong>影響</strong>：這個優化直接帶來額外 <strong>6,000 萬美金</strong>的線上募款和 <strong>288 萬</strong>封額外 Email 註冊。</p>
+<p>教訓：團隊原本「覺得」影片版會贏，因為「比較炫」。數據證明他們的直覺是錯的。</p>
+<h2 id="使用步驟">使用步驟</h2>
+<h3 id="step-1寫下假設">Step 1：寫下假設</h3>
+<p>明確你要測什麼、預期結果、背後原因。沒有假設的 A/B 測試只是在碰運氣。</p>
+<h3 id="step-2計算所需樣本量">Step 2：計算所需樣本量</h3>
+<p>用線上計算器（如 Evan Miller 的工具）。輸入：目前的轉換率、期望偵測到的最小差異、信心水準。</p>
+<h3 id="step-3設計實驗">Step 3：設計實驗</h3>
+<p>一次只改一個變數。如果同時改了按鈕顏色和文案，你不會知道是哪個造成差異。</p>
+<h3 id="step-4跑滿足夠時間">Step 4：跑滿足夠時間</h3>
+<p>不要偷看結果就提前結束（peeking problem）。提前結束會大幅增加假陽性風險。</p>
+<h3 id="step-5分析結果並做決策">Step 5：分析結果並做決策</h3>
+<ul>
+<li>顯著且正向 → 推全量</li>
+<li>顯著且負向 → 放棄這個方向</li>
+<li>不顯著 → 效果太小不值得做，或需要更大樣本</li>
+</ul>
+<h2 id="這樣做-vs-避免這些">這樣做 vs 避免這些</h2>
+<h3 id="這樣做">這樣做</h3>
+<ul>
+<li>先測影響最大的元素 — CTA、首屏、定價比 footer 顏色重要一百倍</li>
+<li>記錄每次實驗的假設和結果 — 建立組織的實驗知識庫</li>
+<li>算好樣本量再開始 — 避免跑了兩週才發現流量不夠</li>
+<li>關注「次要指標」— 轉換率上升但退貨率也上升？那可能不是真正的贏</li>
+</ul>
+<h3 id="避免這些">避免這些</h3>
+<ul>
+<li>不要偷看結果提前結束 — 這是最常見的統計錯誤</li>
+<li>不要同時跑太多實驗 — 實驗之間會互相干擾</li>
+<li>不要 A/B 測試一切 — 按鈕從 12px 改成 13px 不值得跑實驗</li>
+<li>不要忽略長期效果 — 短期轉換提升可能傷害長期留存</li>
+</ul>
+<div class="maki-take">
+<div class="maki-take-label">Maki 觀點 — 電商場景實戰</div>
+<p>A/B 測試在台灣電商最大的障礙是「流量不夠」。</p>
+<p>國際大品牌一天百萬 UV，隨便切 50/50 就能跑出結論。台灣品牌電商可能一天只有 3,000-5,000 UV，要跑到統計顯著性需要好幾週。</p>
+<p>我的建議：</p>
+<ol>
+<li><strong>只測高流量頁面</strong>：首頁、商品列表頁、結帳頁 — 這些頁面流量夠大，測起來才有意義</li>
+<li><strong>測大變化而非微調</strong>：流量小就別測按鈕顏色了，測「有 vs 沒有客戶評價區塊」這種會造成 10%+ 差異的大變化</li>
+<li><strong>用 Sequential Testing</strong>：傳統 A/B 需要固定樣本量，Sequential Testing 允許你邊跑邊看，更適合流量小的情況</li>
+<li><strong>善用 Google Optimize 的替代方案</strong>（如 VWO、AB Tasty）— GA4 原生 A/B 功能對小流量站不友善</li>
+</ol>
+<p>另外一個台灣特色：LINE 推播文案是非常適合 A/B 測試的場景。LINE OA 本身就有分眾推播功能，你可以把 10% 的會員先收到 A 版文案，10% 收到 B 版，看哪個點擊率高，再把贏的版本推給剩下 80%。</p>
+</div> </section> <!-- Similar Frameworks (Comparison) -->  <!-- Related Frameworks --> <section class="related-section" data-astro-cid-d2b6nkir> <h2 class="related-title" data-astro-cid-d2b6nkir>同類框架推薦</h2> <div class="related-grid" data-astro-cid-d2b6nkir> <a href="../north-star/index.html" class="card" data-astro-cid-aluzozqj> <div class="card-number" data-astro-cid-aluzozqj># 07</div> <div class="card-body" data-astro-cid-aluzozqj> <h3 class="card-title" data-astro-cid-aluzozqj>北極星指標</h3> <span class="tag tag-驗證測試" data-astro-cid-aluzozqj>驗證測試</span> <p class="card-desc" data-astro-cid-aluzozqj>找到一個最能代表產品核心價值交付的單一指標，作為全團隊的方向錨點。</p> </div> </a><a href="../lean-canvas/index.html" class="card" data-astro-cid-aluzozqj> <div class="card-number" data-astro-cid-aluzozqj># 09</div> <div class="card-body" data-astro-cid-aluzozqj> <h3 class="card-title" data-astro-cid-aluzozqj>精益畫布</h3> <span class="tag tag-驗證測試" data-astro-cid-aluzozqj>驗證測試</span> <p class="card-desc" data-astro-cid-aluzozqj>一頁紙講清楚你的生意：問題、方案、優勢、指標，適合早期創業快速驗證。</p> </div> </a><a href="../heart/index.html" class="card" data-astro-cid-aluzozqj> <div class="card-number" data-astro-cid-aluzozqj># 20</div> <div class="card-body" data-astro-cid-aluzozqj> <h3 class="card-title" data-astro-cid-aluzozqj>HEART 體驗指標</h3> <span class="tag tag-驗證測試" data-astro-cid-aluzozqj>驗證測試</span> <p class="card-desc" data-astro-cid-aluzozqj>把「使用者體驗好不好」從玄學變成可追蹤的數字 — Google 內部用了十幾年的 UX 量化框架。</p> </div> </a><a href="../wizard-of-oz/index.html" class="card" data-astro-cid-aluzozqj> <div class="card-number" data-astro-cid-aluzozqj># 52</div> <div class="card-body" data-astro-cid-aluzozqj> <h3 class="card-title" data-astro-cid-aluzozqj>Wizard of Oz 測試</h3> <span class="tag tag-驗證測試" data-astro-cid-aluzozqj>驗證測試</span> <p class="card-desc" data-astro-cid-aluzozqj>前台裝自動、後台靠人工，用最低成本驗證「使用者到底買不買單」。</p> </div> </a> </div> </section> </div> </article> <footer class="site-footer" data-astro-cid-sz7xmlte> <div class="container footer-inner" data-astro-cid-sz7xmlte> <a href="../../index.html" class="footer-logo" data-astro-cid-sz7xmlte> <span class="logo-highlight" data-astro-cid-sz7xmlte>PM</span>Frame.works
+</a> <div class="footer-meta" data-astro-cid-sz7xmlte> <span data-astro-cid-sz7xmlte>&copy; 2026 Maki's Digital Atelier. All Rights Reserved.</span> </div> </div> </footer> </body></html>
